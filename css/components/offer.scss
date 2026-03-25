@@ -1,0 +1,258 @@
+.offer {
+  position: relative;
+  z-index: 1;
+
+  .offer-overflow {
+    overflow: hidden;
+  }
+
+  .offer-inner {
+    padding: 225px 0 59px 0;
+    position: relative;
+    z-index: 1;
+
+    &::after {
+      content: "";
+      position: absolute;
+
+      left: -550px;
+      bottom: -350px;
+
+      border-radius: 593px;
+      background: #081933;
+      filter: blur(94.44999694824219px);
+
+      width: 593px;
+      height: 306px;
+      z-index: -1;
+    }
+
+    @include mobile() {
+      padding: 146px 0 0 0;
+    }
+  }
+  .offer-top {
+    padding-left: 66px;
+    margin-bottom: 50px;
+    transform: rotate(-2deg);
+
+    
+
+    @include desctop() {
+      padding-left: 0;
+    }
+
+    @include mobile() {
+      margin-bottom: 20px;
+    }
+  }
+  .section-title {
+    position: relative;
+    z-index: 1;
+    span {
+      position: relative;
+      font-family: "Inter18pt", sans-serif;
+      color: #081933;
+      font-weight: 600;
+      margin: 5px 0 12px;
+      display: inline-block;
+      &::after {
+        content: "";
+        position: absolute;
+
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+
+        border-radius: 8px;
+        border: 5px solid var(--3, #c5522d);
+        background: #f5c640;
+
+        width: calc(100% + 20px);
+        height: calc(100% + 20px);
+        z-index: -1;
+      }
+    }
+
+    @include desctop() {
+      font-size: 32px;
+    }
+
+    @include mobile() {
+      font-size: 32px !important;
+      font-weight: 700;
+      line-height: 110% !important;
+      text-align: start !important;
+
+      br {
+        display: none;
+      }
+    }
+
+    @media (max-width: 360px) {
+      font-size: 30px !important;
+    }
+
+    span {
+      @include mobile() {
+        font-size: 36px !important;
+        line-height: 100% !important;
+      }
+      @media (max-width: 360px) {
+        font-size: 30px !important;
+      }
+    }
+  }
+
+  .offer-text {
+    color: #fbfbfb;
+    font-family: "Belepotan", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    margin-left: 190px;
+    margin-top: -40px;
+
+    @include desctop() {
+      margin-left: 128px;
+      margin-top: -28px;
+    }
+
+    @include mobile() {
+      margin-left: 116px;
+      margin-top: -50px;
+    }
+  }
+
+  .name {
+    color: var(--2, #f5c640);
+    font-family: "Belepotan", sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    margin-left: 156px;
+
+    @include desctop() {
+      margin-left: 100px;
+      font-size: 40px;
+    }
+
+    @include mobile() {
+      font-size: 40px !important;
+      text-align: center;
+      margin-left: 0;
+      line-height: 120% !important;
+    }
+  }
+
+  ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+  .offer-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 60px;
+    opacity: 0;
+    transition: opacity 0.8s;
+    transition-delay: 0.3s;
+    &._active {
+      opacity: 1;
+    }
+
+    @include desctop() {
+      padding-left: 0;
+    }
+
+    @include mobile() {
+      gap: 14px;
+    }
+
+    svg {
+      flex-shrink: 0;
+
+      @include mobile() {
+        width: 25px;
+        height: 25px;
+      }
+    }
+  }
+
+  .offer-box__text {
+    color: #fbfbfb;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+    text-align: center;
+
+    span {
+      color: var(--3, #c5522d);
+      font-weight: 700;
+    }
+  }
+
+  ///////////////////////////
+
+  .offer-left {
+    position: absolute;
+    z-index: -3;
+    width: 1033px;
+    top: 0;
+    left: -880px;
+  }
+  .offer-right {
+    position: absolute;
+    z-index: -3;
+    width: 1033px;
+    top: 0;
+    right: -443px;
+  }
+  .offer-img {
+    position: absolute;
+    z-index: -2;
+    width: 857px;
+    right: -60px;
+    bottom: -20px;
+
+    opacity: 0;
+    transition: opacity 0.8s;
+    transition-delay: 0.5s;
+    &._active {
+      opacity: 1;
+    }
+
+    @include over-width() {
+      width: 600px;
+    }
+
+    @include desctop() {
+      width: 520px;
+    }
+
+    @include mobile() {
+      position: static;
+      width: 100%;
+    }
+  }
+
+  .offer-right-img {
+    position: absolute;
+    z-index: -1;
+    width: 1003.511px;
+    right: -427px;
+    top: -72px;
+
+    @include desctop() {
+      width: 800px;
+      top: 90px;
+    }
+
+    @include mobile() {
+      right: -220px;
+      width: 600px;
+      top: 120px;
+    }
+  }
+}
